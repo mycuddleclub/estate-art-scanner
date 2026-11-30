@@ -1,12 +1,4 @@
 {
-  "5162112": {
-    "zip": "20854",
-    "city": "Potomac",
-    "state": "MD",
-    "name": "Second Weekend Potomac Estate Sale",
-    "first_seen": "2026-11-16T16:40:13.995259+00:00",
-    "last_photo_count": 0
-  },
   "5165709": {
     "zip": "48301",
     "city": "Bloomfield Hills",
@@ -61,7 +53,7 @@
     "state": "IL",
     "name": "Sheridan Sales Holiday Special!",
     "first_seen": "2026-11-26T17:28:22.743378+00:00",
-    "last_photo_count": 4
+    "last_photo_count": 7
   },
   "5173548": {
     "zip": "78212",
@@ -69,6 +61,30 @@
     "state": "TX",
     "name": "Just in time for XMAS",
     "first_seen": "2026-11-26T17:28:22.743434+00:00",
+    "last_photo_count": 0
+  },
+  "5176167": {
+    "zip": "34102",
+    "city": "Naples",
+    "state": "FL",
+    "name": "+++Elite Estate Extravaganza: High-End Furnishings & Rare Finds Must Go!!!",
+    "first_seen": "2026-11-30T19:52:50.044825+00:00",
+    "last_photo_count": 6
+  },
+  "5176308": {
+    "zip": "77005",
+    "city": "Houston",
+    "state": "TX",
+    "name": "Vintage West University Estate Treasures for All just in time for Christmas!",
+    "first_seen": "2026-11-30T19:52:50.044890+00:00",
+    "last_photo_count": 0
+  },
+  "5176767": {
+    "zip": "70118",
+    "city": "New Orleans",
+    "state": "LA",
+    "name": "New Orleans Estate Sale",
+    "first_seen": "2026-11-30T19:52:50.044918+00:00",
     "last_photo_count": 0
   }
 }
