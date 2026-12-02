@@ -7,22 +7,6 @@
     "first_seen": "2026-11-19T16:13:34.261218+00:00",
     "last_photo_count": 1
   },
-  "5167401": {
-    "zip": "22101",
-    "city": "Mc Lean",
-    "state": "VA",
-    "name": "The Loudoun County Mansion Collection | 9,000 SF Luxury Downsizing Online Auction",
-    "first_seen": "2026-11-20T15:52:28.838698+00:00",
-    "last_photo_count": 1
-  },
-  "5167338": {
-    "zip": "22102",
-    "city": "Mc Lean",
-    "state": "VA",
-    "name": "Ring Around the Rotonda",
-    "first_seen": "2026-11-20T15:52:28.838766+00:00",
-    "last_photo_count": 1
-  },
   "5169429": {
     "zip": "90274",
     "city": "Palos Verdes Peninsula",
@@ -55,14 +39,6 @@
     "first_seen": "2026-11-26T17:28:22.743378+00:00",
     "last_photo_count": 7
   },
-  "5173548": {
-    "zip": "78212",
-    "city": "San Antonio",
-    "state": "TX",
-    "name": "Just in time for XMAS",
-    "first_seen": "2026-11-26T17:28:22.743434+00:00",
-    "last_photo_count": 0
-  },
   "5176167": {
     "zip": "34102",
     "city": "Naples",
@@ -85,6 +61,22 @@
     "state": "LA",
     "name": "New Orleans Estate Sale",
     "first_seen": "2026-11-30T19:52:50.044918+00:00",
+    "last_photo_count": 0
+  },
+  "5177511": {
+    "zip": "78209",
+    "city": "San Antonio",
+    "state": "TX",
+    "name": "Vandiver",
+    "first_seen": "2026-12-02T03:51:19.283661+00:00",
+    "last_photo_count": 4
+  },
+  "5178015": {
+    "zip": "60201",
+    "city": "Evanston",
+    "state": "IL",
+    "name": "Collector\u2019s Sale in Northwest Evanston",
+    "first_seen": "2026-12-02T03:51:19.283703+00:00",
     "last_photo_count": 0
   }
 }
