@@ -1,12 +1,4 @@
 {
-  "5165709": {
-    "zip": "48301",
-    "city": "Bloomfield Hills",
-    "state": "MI",
-    "name": "Bloomfield Hills Estate Sale",
-    "first_seen": "2026-11-19T16:13:34.261218+00:00",
-    "last_photo_count": 1
-  },
   "5169429": {
     "zip": "90274",
     "city": "Palos Verdes Peninsula",
@@ -70,13 +62,5 @@
     "name": "Vandiver",
     "first_seen": "2026-12-02T03:51:19.283661+00:00",
     "last_photo_count": 4
-  },
-  "5178015": {
-    "zip": "60201",
-    "city": "Evanston",
-    "state": "IL",
-    "name": "Collector\u2019s Sale in Northwest Evanston",
-    "first_seen": "2026-12-02T03:51:19.283703+00:00",
-    "last_photo_count": 0
   }
 }
