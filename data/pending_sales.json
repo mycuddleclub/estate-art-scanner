@@ -62,5 +62,37 @@
     "name": "Vandiver",
     "first_seen": "2026-12-02T03:51:19.283661+00:00",
     "last_photo_count": 4
+  },
+  "5182443": {
+    "zip": "70115",
+    "city": "New Orleans",
+    "state": "LA",
+    "name": "New Orleans Off Site Estate Sale",
+    "first_seen": "2026-12-05T16:01:47.437265+00:00",
+    "last_photo_count": 0
+  },
+  "5182653": {
+    "zip": "93108",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "name": "Montecito Estate Sale",
+    "first_seen": "2026-12-05T16:01:47.437355+00:00",
+    "last_photo_count": 0
+  },
+  "5182848": {
+    "zip": "91108",
+    "city": "San Marino",
+    "state": "CA",
+    "name": "San Marino Estate Sale",
+    "first_seen": "2026-12-05T16:01:47.437380+00:00",
+    "last_photo_count": 0
+  },
+  "5182503": {
+    "zip": "32792",
+    "city": "Winter Park",
+    "state": "FL",
+    "name": "Golden Oldies",
+    "first_seen": "2026-12-05T16:01:47.437400+00:00",
+    "last_photo_count": 0
   }
 }
