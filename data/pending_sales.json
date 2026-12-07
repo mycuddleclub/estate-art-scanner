@@ -1,20 +1,4 @@
 {
-  "5169429": {
-    "zip": "90274",
-    "city": "Palos Verdes Peninsula",
-    "state": "CA",
-    "name": "Palos Verdes Estate - Lladro, Books and More!",
-    "first_seen": "2026-11-23T18:54:41.543645+00:00",
-    "last_photo_count": 1
-  },
-  "5169351": {
-    "zip": "44022",
-    "city": "Chagrin Falls",
-    "state": "OH",
-    "name": "One day move out sale\u2014all must go!",
-    "first_seen": "2026-11-23T18:54:41.543733+00:00",
-    "last_photo_count": 3
-  },
   "5173494": {
     "zip": "60091",
     "city": "Wilmette",
@@ -22,14 +6,6 @@
     "name": "Sheridan Sales Holiday Special!",
     "first_seen": "2026-11-26T17:28:22.743378+00:00",
     "last_photo_count": 7
-  },
-  "5176167": {
-    "zip": "34102",
-    "city": "Naples",
-    "state": "FL",
-    "name": "+++Elite Estate Extravaganza: High-End Furnishings & Rare Finds Must Go!!!",
-    "first_seen": "2026-11-30T19:52:50.044825+00:00",
-    "last_photo_count": 6
   },
   "5176308": {
     "zip": "77005",
@@ -71,20 +47,36 @@
     "first_seen": "2026-12-05T16:01:47.437355+00:00",
     "last_photo_count": 0
   },
-  "5182848": {
-    "zip": "91108",
-    "city": "San Marino",
-    "state": "CA",
-    "name": "San Marino Estate Sale",
-    "first_seen": "2026-12-05T16:01:47.437380+00:00",
+  "5184360": {
+    "zip": "44122",
+    "city": "Shaker Heights",
+    "state": "OH",
+    "name": "Blue Moon Sale in Shaker Heights!",
+    "first_seen": "2026-12-07T20:25:50.911348+00:00",
     "last_photo_count": 1
   },
-  "5182503": {
-    "zip": "32792",
-    "city": "Winter Park",
-    "state": "FL",
-    "name": "Golden Oldies",
-    "first_seen": "2026-12-05T16:01:47.437400+00:00",
-    "last_photo_count": 1
+  "5184777": {
+    "zip": "48301",
+    "city": "Bloomfield Hills",
+    "state": "MI",
+    "name": "Bloomfield Hills Estate Sale",
+    "first_seen": "2026-12-07T20:25:50.911393+00:00",
+    "last_photo_count": 3
+  },
+  "5184963": {
+    "zip": "60091",
+    "city": "Wilmette",
+    "state": "IL",
+    "name": "DESIGNER LIGHTING LIQUIDATION",
+    "first_seen": "2026-12-07T20:25:50.911414+00:00",
+    "last_photo_count": 7
+  },
+  "5185065": {
+    "zip": "60201",
+    "city": "Evanston",
+    "state": "IL",
+    "name": "ANOTHER KEYSTONE ESTATE SALE",
+    "first_seen": "2026-12-07T20:25:50.911428+00:00",
+    "last_photo_count": 0
   }
 }
