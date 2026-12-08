@@ -55,28 +55,28 @@
     "first_seen": "2026-12-07T20:25:50.911348+00:00",
     "last_photo_count": 1
   },
-  "5184777": {
-    "zip": "48301",
-    "city": "Bloomfield Hills",
-    "state": "MI",
-    "name": "Bloomfield Hills Estate Sale",
-    "first_seen": "2026-12-07T20:25:50.911393+00:00",
-    "last_photo_count": 3
-  },
   "5184963": {
     "zip": "60091",
     "city": "Wilmette",
     "state": "IL",
     "name": "DESIGNER LIGHTING LIQUIDATION",
     "first_seen": "2026-12-07T20:25:50.911414+00:00",
-    "last_photo_count": 7
+    "last_photo_count": 11
   },
-  "5185065": {
-    "zip": "60201",
-    "city": "Evanston",
+  "5185953": {
+    "zip": "60093",
+    "city": "Winnetka",
     "state": "IL",
-    "name": "ANOTHER KEYSTONE ESTATE SALE",
-    "first_seen": "2026-12-07T20:25:50.911428+00:00",
-    "last_photo_count": 0
+    "name": "A Life Well Collected, Winnetka by Appointment",
+    "first_seen": "2026-12-08T19:15:00.262307+00:00",
+    "last_photo_count": 1
+  },
+  "5185236": {
+    "zip": "20854",
+    "city": "Potomac",
+    "state": "MD",
+    "name": "Who Doesn't Love LLadro",
+    "first_seen": "2026-12-08T19:15:00.262387+00:00",
+    "last_photo_count": 7
   }
 }
