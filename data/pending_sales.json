@@ -1,12 +1,4 @@
 {
-  "5176767": {
-    "zip": "70118",
-    "city": "New Orleans",
-    "state": "LA",
-    "name": "New Orleans Estate Sale",
-    "first_seen": "2026-11-30T19:52:50.044918+00:00",
-    "last_photo_count": 0
-  },
   "5177511": {
     "zip": "78209",
     "city": "San Antonio",
@@ -86,5 +78,29 @@
     "name": "West University Estate",
     "first_seen": "2026-12-12T22:52:10.921176+00:00",
     "last_photo_count": 2
+  },
+  "5191974": {
+    "zip": "48009",
+    "city": "Birmingham",
+    "state": "MI",
+    "name": "Beautiful BIRMINGHAM Estate Sale",
+    "first_seen": "2026-12-15T03:03:46.883567+00:00",
+    "last_photo_count": 4
+  },
+  "5191461": {
+    "zip": "70115",
+    "city": "New Orleans",
+    "state": "LA",
+    "name": "Uptown Maximalist",
+    "first_seen": "2026-12-15T03:03:46.883649+00:00",
+    "last_photo_count": 0
+  },
+  "5192064": {
+    "zip": "70115",
+    "city": "New Orleans",
+    "state": "LA",
+    "name": "New Orleans Estate Sale",
+    "first_seen": "2026-12-15T03:03:46.883703+00:00",
+    "last_photo_count": 0
   }
 }
