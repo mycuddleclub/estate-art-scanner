@@ -1,12 +1,4 @@
 {
-  "5177511": {
-    "zip": "78209",
-    "city": "San Antonio",
-    "state": "TX",
-    "name": "Vandiver",
-    "first_seen": "2026-12-02T03:51:19.283661+00:00",
-    "last_photo_count": 4
-  },
   "5182653": {
     "zip": "93108",
     "city": "Santa Barbara",
@@ -110,5 +102,13 @@
     "name": "Berry Hill Estate Sale | Friendly Village China, Antique Pine & Vintage Finds",
     "first_seen": "2026-12-16T02:44:48.732904+00:00",
     "last_photo_count": 1
+  },
+  "5193090": {
+    "zip": "60091",
+    "city": "Wilmette",
+    "state": "IL",
+    "name": "DESIGNER LIGHTING LIQUIDATION",
+    "first_seen": "2026-12-16T17:44:04.968440+00:00",
+    "last_photo_count": 11
   }
 }
