@@ -87,14 +87,6 @@
     "first_seen": "2026-12-15T03:03:46.883567+00:00",
     "last_photo_count": 4
   },
-  "5191461": {
-    "zip": "70115",
-    "city": "New Orleans",
-    "state": "LA",
-    "name": "Uptown Maximalist",
-    "first_seen": "2026-12-15T03:03:46.883649+00:00",
-    "last_photo_count": 0
-  },
   "5192064": {
     "zip": "70115",
     "city": "New Orleans",
@@ -102,5 +94,21 @@
     "name": "New Orleans Estate Sale",
     "first_seen": "2026-12-15T03:03:46.883703+00:00",
     "last_photo_count": 0
+  },
+  "5192865": {
+    "zip": "34231",
+    "city": "Sarasota",
+    "state": "FL",
+    "name": "Vintage Clothes and Christmas Gifts",
+    "first_seen": "2026-12-16T02:44:48.732830+00:00",
+    "last_photo_count": 10
+  },
+  "5193237": {
+    "zip": "37205",
+    "city": "Nashville",
+    "state": "TN",
+    "name": "Berry Hill Estate Sale | Friendly Village China, Antique Pine & Vintage Finds",
+    "first_seen": "2026-12-16T02:44:48.732904+00:00",
+    "last_photo_count": 1
   }
 }
