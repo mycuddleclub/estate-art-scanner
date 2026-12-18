@@ -63,14 +63,6 @@
     "first_seen": "2026-12-10T23:42:09.018574+00:00",
     "last_photo_count": 1
   },
-  "5190234": {
-    "zip": "77005",
-    "city": "West University Place",
-    "state": "TX",
-    "name": "West University Estate",
-    "first_seen": "2026-12-12T22:52:10.921176+00:00",
-    "last_photo_count": 2
-  },
   "5191974": {
     "zip": "48009",
     "city": "Birmingham",
@@ -110,5 +102,13 @@
     "name": "DESIGNER LIGHTING LIQUIDATION",
     "first_seen": "2026-12-16T17:44:04.968440+00:00",
     "last_photo_count": 11
+  },
+  "5194920": {
+    "zip": "20854",
+    "city": "Potomac",
+    "state": "MD",
+    "name": "Potomac",
+    "first_seen": "2026-12-18T13:33:08.614522+00:00",
+    "last_photo_count": 1
   }
 }
