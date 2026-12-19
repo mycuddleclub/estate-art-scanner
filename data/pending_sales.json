@@ -110,5 +110,21 @@
     "name": "Potomac",
     "first_seen": "2026-12-18T13:33:08.614522+00:00",
     "last_photo_count": 1
+  },
+  "5195439": {
+    "zip": "75225",
+    "city": "Dallas",
+    "state": "TX",
+    "name": "Designers Edit",
+    "first_seen": "2026-12-19T12:54:11.602699+00:00",
+    "last_photo_count": 5
+  },
+  "5195598": {
+    "zip": "32792",
+    "city": "Winter Park",
+    "state": "FL",
+    "name": "Holiday Grooves",
+    "first_seen": "2026-12-19T12:54:11.602811+00:00",
+    "last_photo_count": 0
   }
 }
