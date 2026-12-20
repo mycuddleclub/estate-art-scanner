@@ -1,12 +1,4 @@
 {
-  "5182653": {
-    "zip": "93108",
-    "city": "Santa Barbara",
-    "state": "CA",
-    "name": "Montecito Estate Sale",
-    "first_seen": "2026-12-05T16:01:47.437355+00:00",
-    "last_photo_count": 0
-  },
   "5184360": {
     "zip": "44122",
     "city": "Shaker Heights",
@@ -125,6 +117,6 @@
     "state": "FL",
     "name": "Holiday Grooves",
     "first_seen": "2026-12-19T12:54:11.602811+00:00",
-    "last_photo_count": 0
+    "last_photo_count": 1
   }
 }
