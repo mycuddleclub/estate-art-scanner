@@ -1,20 +1,4 @@
 {
-  "5184360": {
-    "zip": "44122",
-    "city": "Shaker Heights",
-    "state": "OH",
-    "name": "Blue Moon Sale in Shaker Heights!",
-    "first_seen": "2026-12-07T20:25:50.911348+00:00",
-    "last_photo_count": 1
-  },
-  "5184963": {
-    "zip": "60091",
-    "city": "Wilmette",
-    "state": "IL",
-    "name": "DESIGNER LIGHTING LIQUIDATION",
-    "first_seen": "2026-12-07T20:25:50.911414+00:00",
-    "last_photo_count": 11
-  },
   "5186604": {
     "zip": "48304",
     "city": "Bloomfield Hills",
@@ -79,14 +63,6 @@
     "first_seen": "2026-12-16T02:44:48.732830+00:00",
     "last_photo_count": 10
   },
-  "5193237": {
-    "zip": "37205",
-    "city": "Nashville",
-    "state": "TN",
-    "name": "Berry Hill Estate Sale | Friendly Village China, Antique Pine & Vintage Finds",
-    "first_seen": "2026-12-16T02:44:48.732904+00:00",
-    "last_photo_count": 1
-  },
   "5193090": {
     "zip": "60091",
     "city": "Wilmette",
@@ -111,12 +87,12 @@
     "first_seen": "2026-12-19T12:54:11.602699+00:00",
     "last_photo_count": 5
   },
-  "5195598": {
-    "zip": "32792",
-    "city": "Winter Park",
-    "state": "FL",
-    "name": "Holiday Grooves",
-    "first_seen": "2026-12-19T12:54:11.602811+00:00",
-    "last_photo_count": 2
+  "5196807": {
+    "zip": "77007",
+    "city": "Houston",
+    "state": "TX",
+    "name": "Houston Estate Sale!",
+    "first_seen": "2026-12-22T14:44:48.336396+00:00",
+    "last_photo_count": 1
   }
 }
