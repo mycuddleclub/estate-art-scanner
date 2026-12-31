@@ -1,12 +1,4 @@
 {
-  "5193090": {
-    "zip": "60091",
-    "city": "Wilmette",
-    "state": "IL",
-    "name": "DESIGNER LIGHTING LIQUIDATION",
-    "first_seen": "2026-12-16T17:44:04.968440+00:00",
-    "last_photo_count": 11
-  },
   "5194920": {
     "zip": "20854",
     "city": "Potomac",
@@ -69,6 +61,14 @@
     "state": "WA",
     "name": "Mercer Island Antique, and Vintage Wonders",
     "first_seen": "2026-12-30T14:50:15.672033+00:00",
+    "last_photo_count": 0
+  },
+  "5201106": {
+    "zip": "55105",
+    "city": "Saint Paul",
+    "state": "MN",
+    "name": "Blue Moon Estate Sales/St.Paul, MN",
+    "first_seen": "2026-12-31T15:00:18.353673+00:00",
     "last_photo_count": 0
   }
 }
