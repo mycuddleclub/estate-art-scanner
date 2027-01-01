@@ -1,12 +1,4 @@
 {
-  "5194920": {
-    "zip": "20854",
-    "city": "Potomac",
-    "state": "MD",
-    "name": "Potomac",
-    "first_seen": "2026-12-18T13:33:08.614522+00:00",
-    "last_photo_count": 1
-  },
   "5195439": {
     "zip": "75225",
     "city": "Dallas",
@@ -30,14 +22,6 @@
     "name": "A Pop of Personality! Eclectic Highland Park Estate Sale",
     "first_seen": "2026-12-29T15:33:42.759764+00:00",
     "last_photo_count": 8
-  },
-  "5199645": {
-    "zip": "60045",
-    "city": "Lake Forest",
-    "state": "IL",
-    "name": "Sophisticated Furnishings & Fashion in Lake Forest, by Paxem",
-    "first_seen": "2026-12-29T15:33:42.759826+00:00",
-    "last_photo_count": 0
   },
   "5199999": {
     "zip": "48304",
@@ -69,6 +53,22 @@
     "state": "MN",
     "name": "Blue Moon Estate Sales/St.Paul, MN",
     "first_seen": "2026-12-31T15:00:18.353673+00:00",
+    "last_photo_count": 0
+  },
+  "5202258": {
+    "zip": "20817",
+    "city": "Bethesda",
+    "state": "MD",
+    "name": "Bannockburn (MD) Sale",
+    "first_seen": "2027-01-01T15:30:29.768823+00:00",
+    "last_photo_count": 0
+  },
+  "5202249": {
+    "zip": "20854",
+    "city": "Potomac",
+    "state": "MD",
+    "name": "Rockville Estate Sale",
+    "first_seen": "2027-01-01T15:30:29.768911+00:00",
     "last_photo_count": 0
   }
 }
